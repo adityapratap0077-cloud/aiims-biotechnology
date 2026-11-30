@@ -151,7 +151,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
             </div>
           </div>
           <div className="w-full bg-slate-100 h-1.5 rounded-full mt-3 overflow-hidden">
-             <div className="bg-red-500 h-full rounded-full transition-all duration-1000" style={{ width: `${(stats.completedHY / stats.totalHY) * 100}%` }}></div>
+             <div className="bg-red-500 h-full w-full origin-left rounded-full transition-transform duration-1000" style={{ transform: `scaleX(${stats.completedHY / stats.totalHY})` }}></div>
           </div>
         </Card>
 
@@ -245,8 +245,8 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
                             </div>
                             <div className="w-full bg-slate-100 h-2.5 rounded-full overflow-hidden">
                                 <div 
-                                    className={`h-full rounded-full ${sub.color} transition-all duration-1000`} 
-                                    style={{ width: `${sub.percentage}%` }}
+                                    className={`h-full w-full origin-left rounded-full ${sub.color} transition-transform duration-1000`} 
+                                    style={{ transform: `scaleX(${sub.percentage / 100})` }}
                                 ></div>
                             </div>
                             <p className="text-[10px] text-slate-400 mt-1 text-right">{sub.completed}/{sub.total} Topics</p>
