@@ -182,19 +182,19 @@ export const MistakeLogView: React.FC<MistakeLogViewProps> = ({ syllabus, mistak
                     <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                         <div className="bg-red-50 border border-red-100 p-3 rounded-lg flex flex-col items-center">
                             <span className="text-2xl font-bold text-red-600">{stats.conceptual}</span>
-                            <span className="text-[10px] uppercase font-bold text-red-400">Conceptual</span>
+                            <span className="text-[10px] uppercase font-bold text-red-700">Conceptual</span>
                         </div>
                         <div className="bg-purple-50 border border-purple-100 p-3 rounded-lg flex flex-col items-center">
                             <span className="text-2xl font-bold text-purple-600">{stats.recall}</span>
-                            <span className="text-[10px] uppercase font-bold text-purple-400">Recall</span>
+                            <span className="text-[10px] uppercase font-bold text-purple-700">Recall</span>
                         </div>
                         <div className="bg-amber-50 border border-amber-100 p-3 rounded-lg flex flex-col items-center">
                             <span className="text-2xl font-bold text-amber-600">{stats.calculation}</span>
-                            <span className="text-[10px] uppercase font-bold text-amber-400">Calc</span>
+                            <span className="text-[10px] uppercase font-bold text-amber-700">Calc</span>
                         </div>
                         <div className="bg-blue-50 border border-blue-100 p-3 rounded-lg flex flex-col items-center">
                             <span className="text-2xl font-bold text-blue-600">{stats.silly}</span>
-                            <span className="text-[10px] uppercase font-bold text-blue-400">Silly</span>
+                            <span className="text-[10px] uppercase font-bold text-blue-700">Silly</span>
                         </div>
                     </div>
                 )}
