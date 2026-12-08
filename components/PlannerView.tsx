@@ -236,11 +236,11 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                                             )
                                         })
                                     ) : (
-                                        <div className="h-full flex flex-col items-center justify-center text-slate-300 opacity-60">
+                                        <div className="h-full flex flex-col items-center justify-center text-slate-500">
                                             {dayObj.isRestDay ? (
                                                 <>
                                                     <RefreshCw size={20} className="mb-2 text-amber-400" />
-                                                    <span className="text-[10px] font-bold text-amber-500 uppercase tracking-wide">Revision / Rest</span>
+                                                    <span className="text-[10px] font-bold text-amber-700 uppercase tracking-wide">Revision / Rest</span>
                                                 </>
                                             ) : (
                                                 <span className="text-[10px]">Free Slot</span>
@@ -315,7 +315,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                                         title="Click to view in Syllabus"
                                     >
                                         <div className="flex items-center gap-3 overflow-hidden">
-                                            <div className="text-xs font-bold text-red-400 w-5 shrink-0">#{idx + 1}</div>
+                                            <div className="text-xs font-bold text-red-700 w-5 shrink-0">#{idx + 1}</div>
                                             <div className="min-w-0">
                                                 <p className="text-xs font-bold text-slate-800 truncate group-hover:text-brand-600 transition-colors">{t.name}</p>
                                                 <div className="flex items-center gap-2 mt-0.5">
