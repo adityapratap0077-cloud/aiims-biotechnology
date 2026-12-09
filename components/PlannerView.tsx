@@ -174,7 +174,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
             </div>
         </div>
         <div className="text-right hidden md:block border-l pl-6 border-slate-100">
-            <p className="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1">Current Date</p>
+            <p className="text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Current Date</p>
             <p className="text-xl font-bold text-slate-800">{formattedDate}</p>
         </div>
        </div>
@@ -188,7 +188,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                          <p className="text-xs text-slate-500 italic">
                             Plan starts/resets from the <strong>10th</strong>. Topics are balanced (Bio mixed with Chem/Phys).
                         </p>
-                        <div className="flex gap-2 text-[10px] font-bold uppercase text-slate-400">
+                        <div className="flex gap-2 text-[10px] font-bold uppercase text-slate-500">
                             <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-emerald-500"></div> Bio</span>
                             <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-indigo-500"></div> Other</span>
                             <span className="flex items-center gap-1"><div className="w-2 h-2 rounded-full bg-red-500"></div> HY</span>
@@ -206,7 +206,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                                 }`}
                             >
                                 <div className={`text-center mb-3 pb-2 border-b ${dayObj.isToday ? 'border-brand-200' : 'border-slate-100'}`}>
-                                    <span className={`text-[10px] font-bold uppercase tracking-wider block ${dayObj.isToday ? 'text-brand-700' : 'text-slate-400'}`}>{dayObj.dayName}</span>
+                                    <span className={`text-[10px] font-bold uppercase tracking-wider block ${dayObj.isToday ? 'text-brand-700' : 'text-slate-500'}`}>{dayObj.dayName}</span>
                                     <span className={`text-xl font-bold block ${dayObj.isToday ? 'text-brand-900' : 'text-slate-700'}`}>{dayObj.dateStr}</span>
                                 </div>
                                 
@@ -304,7 +304,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                     ) : (
                         <div className="max-h-[350px] overflow-y-auto custom-scrollbar">
                             <div className="p-2 space-y-2">
-                                <div className="px-2 py-1 bg-slate-50 text-[10px] text-slate-400 uppercase font-bold tracking-wider rounded">
+                                <div className="px-2 py-1 bg-slate-50 text-[10px] text-slate-500 uppercase font-bold tracking-wider rounded">
                                     Missed since the 10th
                                 </div>
                                 {backlogs.map((t, idx) => (
@@ -324,7 +324,7 @@ export const PlannerView: React.FC<PlannerViewProps> = ({ syllabus, onNavigate }
                                                             <Flame size={8} fill="currentColor" /> HY
                                                         </span>
                                                     )}
-                                                    <span className="text-[9px] text-slate-400 uppercase tracking-wide">Not Done</span>
+                                                    <span className="text-[9px] text-slate-500 uppercase tracking-wide">Not Done</span>
                                                 </div>
                                             </div>
                                         </div>

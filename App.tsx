@@ -93,7 +93,7 @@ const App: React.FC = () => {
             <GraduationCap size={28} />
             <span className="font-bold text-lg tracking-tight">AIIMS Biotech</span>
           </div>
-          <p className="text-xs text-slate-400 mt-1 uppercase tracking-wider font-semibold">Command Center</p>
+          <p className="text-xs text-slate-500 mt-1 uppercase tracking-wider font-semibold">Command Center</p>
         </div>
         
         <nav className="p-4 space-y-1">

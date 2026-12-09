@@ -221,7 +221,7 @@ export const MistakeLogView: React.FC<MistakeLogViewProps> = ({ syllabus, mistak
                 <div className="space-y-4">
                     {filteredMistakes.length === 0 ? (
                         <div className="flex flex-col items-center justify-center h-48 bg-slate-50 border border-dashed border-slate-300 rounded-lg">
-                            <p className="text-slate-400 font-medium text-sm">
+                            <p className="text-slate-500 font-medium text-sm">
                                 {mistakes.length === 0 ? "No mistakes logged yet." : "No mistakes found for this filter."}
                             </p>
                         </div>
@@ -249,7 +249,7 @@ export const MistakeLogView: React.FC<MistakeLogViewProps> = ({ syllabus, mistak
                                                     <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded ${getTypeColor(m.type)} border bg-opacity-50`}>
                                                         {m.type}
                                                     </span>
-                                                    <span className="text-[10px] text-slate-400">
+                                                    <span className="text-[10px] text-slate-500">
                                                         {new Date(m.date).toLocaleDateString()}
                                                     </span>
                                                 </div>
