@@ -128,7 +128,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
         <Card className="border-l-4 border-l-brand-600 shadow-md">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs font-bold uppercase text-slate-400 tracking-wider">Readiness</p>
+              <p className="text-xs font-bold uppercase text-slate-500 tracking-wider">Readiness</p>
               <h3 className="text-3xl font-bold text-slate-800 mt-1">{stats.readinessScore}%</h3>
             </div>
             <div className="p-2.5 bg-brand-50 rounded-xl text-brand-600">
@@ -141,9 +141,9 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
         <Card className="border-l-4 border-l-red-500 shadow-md">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs font-bold uppercase text-slate-400 tracking-wider">HY Mastery</p>
+              <p className="text-xs font-bold uppercase text-slate-500 tracking-wider">HY Mastery</p>
               <h3 className="text-3xl font-bold text-slate-800 mt-1">
-                {stats.completedHY}<span className="text-lg text-slate-400 font-medium">/{stats.totalHY}</span>
+                {stats.completedHY}<span className="text-lg text-slate-500 font-medium">/{stats.totalHY}</span>
               </h3>
             </div>
             <div className="p-2.5 bg-red-50 rounded-xl text-red-500">
@@ -158,7 +158,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
         <Card className="border-l-4 border-l-amber-500 shadow-md">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs font-bold uppercase text-slate-400 tracking-wider">Countdown</p>
+              <p className="text-xs font-bold uppercase text-slate-500 tracking-wider">Countdown</p>
               <h3 className="text-3xl font-bold text-slate-800 mt-1">{daysLeft}</h3>
             </div>
             <div className="p-2.5 bg-amber-50 rounded-xl text-amber-500">
@@ -171,7 +171,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
         <Card className="border-l-4 border-l-indigo-500 shadow-md">
           <div className="flex items-start justify-between">
             <div>
-              <p className="text-xs font-bold uppercase text-slate-400 tracking-wider">Mistakes Logged</p>
+              <p className="text-xs font-bold uppercase text-slate-500 tracking-wider">Mistakes Logged</p>
               <h3 className="text-3xl font-bold text-slate-800 mt-1">{mistakes.length}</h3>
             </div>
             <div className="p-2.5 bg-indigo-50 rounded-xl text-indigo-500">
@@ -249,7 +249,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
                                     style={{ transform: `scaleX(${sub.percentage / 100})` }}
                                 ></div>
                             </div>
-                            <p className="text-[10px] text-slate-400 mt-1 text-right">{sub.completed}/{sub.total} Topics</p>
+                            <p className="text-[10px] text-slate-500 mt-1 text-right">{sub.completed}/{sub.total} Topics</p>
                         </div>
                     ))}
                 </div>
@@ -328,7 +328,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
                         </div>
                     </div>
                 ) : (
-                    <div className="text-center py-6 text-slate-400 text-xs">
+                    <div className="text-center py-6 text-slate-500 text-xs">
                         No mistakes logged yet.
                     </div>
                 )}
