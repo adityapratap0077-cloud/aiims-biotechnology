@@ -691,7 +691,7 @@ Follow these Formatting & Style Rules:
                         <div className={`flex flex-col max-w-[85%] sm:max-w-[80%] ${msg.role === 'user' ? 'items-end' : 'items-start'}`}>
                             <div className={`px-6 py-4 rounded-2xl text-[15px] leading-7 shadow-sm ${
                                 msg.role === 'user' 
-                                ? 'bg-brand-600 text-white rounded-tr-none shadow-md shadow-brand-500/10' 
+                                ? 'bg-brand-700 text-white rounded-tr-none shadow-md shadow-brand-500/10' 
                                 : 'bg-white text-slate-800 border border-slate-200 rounded-tl-none shadow-sm'
                             }`}>
                                 {renderChatResponse(msg.text, msg.role === 'user')}
