@@ -97,7 +97,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({ syllabus, onUpdateTo
   };
 
   const renderMarkdown = (text: string) => {
-      if (!text) return <p className="text-slate-400 italic">No notes yet. Click 'Edit' to write or 'Auto-Generate' to use AI.</p>;
+      if (!text) return <p className="text-slate-500 italic">No notes yet. Click 'Edit' to write or 'Auto-Generate' to use AI.</p>;
 
       return text.split('\n').map((line, i) => {
         if (line.startsWith('### ')) return <h4 key={i} className="text-sm font-bold text-slate-800 mt-4 mb-2">{line.replace('### ', '')}</h4>;
@@ -359,7 +359,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({ syllabus, onUpdateTo
                                                                                 value={topic.notes || ''}
                                                                                 onChange={(e) => onUpdateTopic(topic.id, { notes: e.target.value })}
                                                                             />
-                                                                            <div className="absolute right-3 bottom-2 text-[10px] text-slate-400 pointer-events-none italic">
+                                                                            <div className="absolute right-3 bottom-2 text-[10px] text-slate-500 pointer-events-none italic">
                                                                                 Auto-saved locally
                                                                             </div>
                                                                         </div>
