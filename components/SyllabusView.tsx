@@ -235,10 +235,10 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({ syllabus, onUpdateTo
                                                                         <Brain size={12} />
                                                                     </div>
                                                                     <span className={`text-[10px] font-bold uppercase tracking-wide ${
-                                                                        topic.recallStrength === 'strong' ? 'text-emerald-600' :
-                                                                        topic.recallStrength === 'partial' ? 'text-amber-600' :
-                                                                        topic.recallStrength === 'weak' ? 'text-red-500' :
-                                                                        'text-slate-300'
+                                                                        topic.recallStrength === 'strong' ? 'text-emerald-700' :
+                                                                        topic.recallStrength === 'partial' ? 'text-amber-700' :
+                                                                        topic.recallStrength === 'weak' ? 'text-red-700' :
+                                                                        'text-slate-500'
                                                                     }`}>
                                                                         {topic.recallStrength === 'none' ? 'None' : topic.recallStrength}
                                                                     </span>
