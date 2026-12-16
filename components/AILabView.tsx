@@ -625,7 +625,7 @@ Follow these Formatting & Style Rules:
              <div className="flex-1 overflow-y-auto p-4 sm:p-8 space-y-6 pb-60">
                 {chatHistory.length === 0 && (
                     <div className="h-full flex flex-col items-center justify-center">
-                        <div className="text-center opacity-80 mb-8 max-w-lg">
+                        <div className="text-center mb-8 max-w-lg">
                             <div className="w-24 h-24 bg-white rounded-3xl flex items-center justify-center mb-6 mx-auto shadow-lg border border-slate-100 transform rotate-3">
                                 <Bot size={48} className="text-brand-500" />
                             </div>
@@ -633,7 +633,7 @@ Follow these Formatting & Style Rules:
                             <p className="text-base text-slate-600 leading-relaxed">
                                 I explain concepts simply using examples from <span className="font-semibold text-emerald-600">Nature</span>, <span className="font-semibold text-red-500">Healthcare</span>, and the <span className="font-semibold text-blue-500">Lab</span>.
                             </p>
-                            <p className="text-sm text-slate-400 mt-2">I also speak Hinglish! "Bhai, samjha de..."</p>
+                            <p className="text-sm text-slate-600 mt-2">I also speak Hinglish! "Bhai, samjha de..."</p>
                         </div>
 
                         {/* Smart Schedule Generator */}
