@@ -550,7 +550,7 @@ Follow these Formatting & Style Rules:
                             onChange={(e) => setPlanSettings(s => ({...s, focus: e.target.value}))}
                             className="w-full bg-slate-800 border border-slate-700 rounded-lg p-2.5 text-sm text-white focus:ring-2 focus:ring-brand-500 outline-none placeholder:text-slate-400"
                           />
-                          <p className="text-[10px] text-slate-400">Leave empty for a balanced revision of weak areas.</p>
+                          <p className="text-[10px] text-slate-500">Leave empty for a balanced revision of weak areas.</p>
                       </div>
 
                       <div className="bg-slate-800 rounded-lg p-3 text-xs text-slate-300 border border-slate-700">
@@ -657,7 +657,7 @@ Follow these Formatting & Style Rules:
                         
                         {/* Example Prompts Grid */}
                         <div className="w-full max-w-4xl px-4">
-                            <div className="flex items-center justify-center gap-4 mb-6 text-slate-400 text-xs font-bold uppercase tracking-widest">
+                            <div className="flex items-center justify-center gap-4 mb-6 text-slate-500 text-xs font-bold uppercase tracking-widest">
                                 <span className="h-px w-8 bg-slate-300"></span>
                                 Start a Conversation
                                 <span className="h-px w-8 bg-slate-300"></span>
@@ -738,10 +738,10 @@ Follow these Formatting & Style Rules:
                     {/* Enhanced Autocomplete Suggestions */}
                     {showSuggestions && suggestions.length > 0 && (
                         <div className="absolute bottom-full mb-3 w-full bg-white/90 backdrop-blur-xl rounded-2xl border border-slate-200/60 shadow-2xl shadow-slate-200/50 overflow-hidden animate-in slide-in-from-bottom-2 fade-in duration-200 z-50">
-                             <div className="bg-slate-50/50 px-4 py-3 border-b border-slate-100 text-[10px] font-bold text-slate-400 uppercase tracking-wider flex justify-between items-center">
+                             <div className="bg-slate-50/50 px-4 py-3 border-b border-slate-100 text-[10px] font-bold text-slate-500 uppercase tracking-wider flex justify-between items-center">
                                 <span>{chatInput ? 'Suggested Topics' : 'Start with High-Yield'}</span>
                                 <div className="flex items-center gap-2">
-                                    <span className="text-[10px] normal-case font-normal text-slate-400 hidden sm:inline">Tap to select</span>
+                                    <span className="text-[10px] normal-case font-normal text-slate-500 hidden sm:inline">Tap to select</span>
                                     <button 
                                         type="button" 
                                         onClick={() => setShowSuggestions(false)}
@@ -800,7 +800,7 @@ Follow these Formatting & Style Rules:
                                 setShowSuggestions(true);
                             }}
                             placeholder={placeholderText}
-                            className={`w-full bg-transparent rounded-full pl-12 py-4 text-[15px] text-slate-800 placeholder:text-slate-400 outline-none ${canShowRecap ? 'pr-24' : 'pr-14'}`}
+                            className={`w-full bg-transparent rounded-full pl-12 py-4 text-[15px] text-slate-800 placeholder:text-slate-500 outline-none ${canShowRecap ? 'pr-24' : 'pr-14'}`}
                         />
                         
                         {canShowRecap && (
@@ -1177,7 +1177,7 @@ Follow these Formatting & Style Rules:
                                     <div className="w-24 h-24 bg-slate-50 rounded-full flex items-center justify-center mb-4">
                                         <BookOpen size={40} className="opacity-40" />
                                     </div>
-                                    <p className="text-lg font-medium text-slate-400">Select a topic to generate notes</p>
+                                    <p className="text-lg font-medium text-slate-500">Select a topic to generate notes</p>
                                 </div>
                             )}
                         </div>
