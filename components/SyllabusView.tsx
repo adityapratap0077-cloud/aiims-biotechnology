@@ -337,7 +337,7 @@ export const SyllabusView: React.FC<SyllabusViewProps> = ({ syllabus, onUpdateTo
                                                                         <button 
                                                                             onClick={() => handleGenerateNotes(topic.id, topic.name, chapter.name, subject.name)}
                                                                             disabled={generatingTopicId === topic.id}
-                                                                            className="flex items-center gap-1.5 text-[10px] font-bold text-brand-600 bg-brand-50 hover:bg-brand-100 px-2 py-1 rounded transition-colors disabled:opacity-50"
+                                                                            className="flex items-center gap-1.5 text-[10px] font-bold text-brand-700 bg-brand-50 hover:bg-brand-100 px-2 py-1 rounded transition-colors disabled:opacity-50"
                                                                         >
                                                                             {generatingTopicId === topic.id ? (
                                                                                 <Loader2 size={12} className="animate-spin" />

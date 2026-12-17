@@ -285,7 +285,7 @@ export const MistakeLogView: React.FC<MistakeLogViewProps> = ({ syllabus, mistak
                                                 <button 
                                                     onClick={() => handleGetAIFix(m)}
                                                     disabled={loadingAiId === m.id}
-                                                    className="flex items-center gap-2 text-xs font-bold text-brand-600 bg-brand-50 hover:bg-brand-100 border border-brand-200 px-3 py-1.5 rounded-full transition-all disabled:opacity-70"
+                                                    className="flex items-center gap-2 text-xs font-bold text-brand-700 bg-brand-50 hover:bg-brand-100 border border-brand-200 px-3 py-1.5 rounded-full transition-all disabled:opacity-70"
                                                 >
                                                     {loadingAiId === m.id ? (
                                                         <Loader2 size={14} className="animate-spin" />
