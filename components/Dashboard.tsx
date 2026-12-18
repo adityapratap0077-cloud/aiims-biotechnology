@@ -202,13 +202,13 @@ export const Dashboard: React.FC<DashboardProps> = ({ syllabus, mistakes, onNavi
                                         <h4 className="font-bold text-slate-800 group-hover:text-brand-700 transition-colors">{topic.name}</h4>
                                         <div className="flex items-center gap-3 mt-1">
                                             {topic.recallStrength === 'weak' && (
-                                                <span className="text-[10px] font-bold uppercase text-red-500 bg-red-50 px-1.5 py-0.5 rounded border border-red-100">Weak Recall</span>
+                                                <span className="text-[10px] font-bold uppercase text-red-700 bg-red-50 px-1.5 py-0.5 rounded border border-red-100">Weak Recall</span>
                                             )}
                                             {topic.status === 'not-started' && (
-                                                <span className="text-[10px] font-bold uppercase text-slate-500 bg-slate-100 px-1.5 py-0.5 rounded">New</span>
+                                                <span className="text-[10px] font-bold uppercase text-slate-600 bg-slate-100 px-1.5 py-0.5 rounded">New</span>
                                             )}
                                             {topic.mistakeCount > 0 && (
-                                                <span className="text-[10px] font-bold uppercase text-amber-600 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-100">{topic.mistakeCount} Mistakes</span>
+                                                <span className="text-[10px] font-bold uppercase text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-100">{topic.mistakeCount} Mistakes</span>
                                             )}
                                         </div>
                                     </div>
