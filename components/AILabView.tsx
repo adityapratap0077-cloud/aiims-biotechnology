@@ -631,7 +631,7 @@ Follow these Formatting & Style Rules:
                             </div>
                             <h3 className="text-2xl font-bold text-slate-800 mb-3">Hi, I'm your Biotech Friend!</h3>
                             <p className="text-base text-slate-600 leading-relaxed">
-                                I explain concepts simply using examples from <span className="font-semibold text-emerald-600">Nature</span>, <span className="font-semibold text-red-500">Healthcare</span>, and the <span className="font-semibold text-blue-500">Lab</span>.
+                                I explain concepts simply using examples from <span className="font-semibold text-emerald-700">Nature</span>, <span className="font-semibold text-red-600">Healthcare</span>, and the <span className="font-semibold text-blue-600">Lab</span>.
                             </p>
                             <p className="text-sm text-slate-600 mt-2">I also speak Hinglish! "Bhai, samjha de..."</p>
                         </div>
